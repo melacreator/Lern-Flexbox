@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <link rel="stylesheet" href="Flexbox.css">
+    <meta name="author" content="Melanie Heß">
+</head>
+
+<body>
+    <header>
+        <p>
+            Hier möchte ich ein Nav, das mit IDs zu meinen Unterpunkten navigieren kann
+
+        </p>
+
+    </header>
+    <main>
+        <h1>Flexbox</h1>
+        <p>Die Flexbox ist ein Layout-Modul in CSS, das es ermöglicht Elemente in einem Container flexibel anzuordnen.
+            Sie ist besonders nützlich, um responsive Designs zu erstellen, da sie sich leicht an die Größe des
+            Bildschirmes anpassen lässt.</p>
+        <p>Mit Flexbox kann man sowohl die Ausrichtugn, als auch den Abstand zwischen den Elementen steuern.</p>
+        <div class="flex-container">
+            <div class="flex-item">
+                <h2>
+                    Grundstruktur:
+                </h2>
+                <p>
+                    Um Flexboxen zu verwenden muss man zuerst den Container als Flex-Container definieren. Dies
+                    geschieht durch die Eigenschaft <code>display: flex;</code>. Danach können die einzelnen Elemente
+                    innerhalb des Containers als Flex-Items behandelt werden.
+                </p>
+            </div>
+            <div class="flex-item">
+                <h2>Beispiel:</h2>
+                <p> container {display: flex;}</p>
+            </div>
+        </div>
+        <p>Die zwei genutzten Container, innerhalb des großen Containers haben die Werte eines <strong>Boxmodells
+            </strong>definiert
+            bekommen, wie:</p>
+        <ul>
+            <li>outline</li>
+            <li>margin</li>
+            <li>border</li>
+            <li>padding</li>
+        </ul>
+        <p>Flexbox ist ein sehr mächtiges Werkzeug für die Gestaltung von Layouts in CSS und wird oft in modernen
+            Webdesigns verwendet.</p>
+        <h1>Eigenschaften der Container</h1>
+        <p>Die wichtigsten Eigenschaften für den Flex-Container sind:</p>
+        <ul class="eigenschaften-liste">
+            <li><code>flex-direction</code>: <br><br>Bestimmt die Richtung der Flex-Items auf der Hauptachse <br>
+                <table>
+                    <tr>
+                        <th>flex-direction</th>
+                        <th>So sieht es aus:</th>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td>row</td>
+                        <td>
+                            <div class="row">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>row-reverse</td>
+                        <td>
+                            <div class="row-reverse">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>column</td>
+                        <td>
+                            <div class="column">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>column-reverse</td>
+                        <td>
+                            <div class="column-reverse">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+
+
+                </table>
+
+            </li>
+            <li><code>justify-content</code>: <br><br>Bestimmt die horizontale Ausrichtung der Flex-Items <br>
+                <table class="hover">
+                    <tr>
+                        <th>justify-content</th>
+                        <th>So sieht es aus:</th>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td>start</td>
+                        <td>
+                            <div class="start">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>end</td>
+                        <td>
+                            <div class="end">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>center</td>
+                        <td>
+                            <div class="center">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>space-between</td>
+                        <td>
+                            <div class="space-between">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>space-around</td>
+                        <td>
+                            <div class="space-around">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>space-evenly</td>
+                        <td>
+                            <div class="space-evenly">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+
+                            </div>
+                        </td>
+                    </tr>
+
+                </table>
+            </li>
+
+            <li><code>align-items</code>: <br><br>Bestimmt die vertikale Ausrichtung der Flex-Items <br>
+
+                <table class="hover">
+                    <tr>
+                        <th>align-items</th>
+                        <th>So sieht es aus:</th>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td>start</td>
+                        <td>
+                            <div class="start2">
+                                <p class="big">1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>end</td>
+                        <td>
+                            <div class="end2">
+                                <p class="big">1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>center</td>
+                        <td>
+                            <div class="center2">
+                                <p class="big">1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>baseline</td>
+                        <td>
+                            <div class="baseline">
+                                <p class="big">1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>stretch</td>
+                        <td>
+                            <div class="stretch">
+                                <p class="big">1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+
+
+                </table>
+            </li>
+
+
+            <li><code>flex-wrap</code>: <br><br>Bestimmt, ob die Flex-Items in eine neue Zeile umbrechen sollen <br>
+
+                <table>
+                    <tr>
+                        <th>flex-wrap</th>
+                        <th>So sieht es aus:</th>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td>wrap</td>
+                        <td>
+                            <div class="wrap">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>nowrap</td>
+                        <td>
+                            <div class="nowrap">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>wrap-reverse</td>
+                        <td>
+                            <div class="wrap-reverse">
+                                <p>1</p>
+                                <p>2</p>
+                                <p>3</p>
+                                <p>4</p>
+                            </div>
+                        </td>
+                    </tr>
+
+                </table>
+
+
+            </li>
+        </ul>
+        <h1>Eigenschaften der Flex-Items</h1>
+        <p>Die wichtigsten Eigenschaften für die Flex-Items sind:</p>
+        <ul class="eigenschaften-liste">
+            <li><code>order</code>: <br> <br>Bestimmt die Reihenfolge der Flex-Items innerhalb des Containers (nur ganze
+                Zahlen, aber auch negative ganze Zahlen)
+                <br>
+                <table>
+                    <tr>
+                        <th>order</th>
+                        <th>So sieht es aus:</th>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td>1,2,3,4</td>
+                        <td>
+                            <div class="order1">
+                                <p id="order-item1">1</p>
+                                <p id="order-item2">2</p>
+                                <p id="order-item3">3</p>
+                                <p id="order-item4">4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1,-1,6,-6</td>
+                        <td>
+                            <div class="order1">
+                                <p id="order-item1">1</p>
+                                <p id="order-item-1">2</p>
+                                <p id="order-item6">3</p>
+                                <p id="order-item-6">4</p>
+                            </div>
+                        </td>
+                    </tr>
+
+                </table>
+
+
+            </li>
+
+
+
+
+            <li><code>flex-grow</code>: <br> <br>Bestimmt, wie viel ein Flex-Item wachsen kann, um den verfügbaren Platz
+                im
+                Container auszufüllen
+                <br>
+                <table>
+                    <tr>
+                        <th>flex-grow</th>
+                        <th>So sieht es aus:</th>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td>Text vergrößern</td>
+                        <td>
+                            <div class="flex-grow1">
+                                <p id="flex-grow-item1">1</p>
+                                <p id="flex-grow-item2">2</p>
+                                <p id="item1">3</p>
+                                <p id="item2">4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Bilder vergrößern</td>
+                        <td>
+                            <div class="flex-grow2">
+                                <p id="item3">1</p>
+                                <div class="bild"><img
+                                        src="https://www.licht-projekte.de/media/image/product/9682/lg/zahl-2-fuer-hausnummernleuchte-schwarz-selbstklebend-ziffer-2.jpg"
+                                        alt="Bild von der 2"></div>
+                                <p id="item3">3</p>
+                                <p id="item3">4</p>
+                            </div>
+                        </td>
+                    </tr>
+
+                </table>
+
+            </li>
+
+
+
+
+            <li><code>flex-shrink</code>: <br><br>Bestimmt, wie viel ein Flex-Item schrumpfen kann, wenn nicht genug
+                Platz im
+                Container vorhanden ist
+                <br>
+                <table>
+                    <tr>
+                        <th>flex-shrink</th>
+                        <th>So sieht es aus:</th>
+                    </tr>
+                    <br>
+                    <tr>
+                        <td>Text verkleinern</td>
+                        <td>
+                            <div class="flex-shrink1">
+                                <p id="flex-shrink-item1">1</p>
+                                <p id="flex-shrink-item2">2</p>
+                                <p id="flex-shrink-item3">3</p>
+                                <p id="flex-shrink-item4">4</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Bilder verkleinern</td>
+                        <td>
+                            <div class="flex-shrink2">
+                                <p id="item4">1</p>
+                                <div class="bild2"><img
+                                        src="https://www.licht-projekte.de/media/image/product/9682/lg/zahl-2-fuer-hausnummernleuchte-schwarz-selbstklebend-ziffer-2.jpg"
+                                        alt="Bild von der 2"></div>
+                                <p id="item4">3</p>
+                                <p id="item4">4</p>
+                            </div>
+                        </td>
+                    </tr>
+
+                </table>
+            </li>
+
+           
+            <li><code>flex-basis</code>: <br><br>Bestimmt die Anfangsgröße eines Flex-Items vor dem Wachstum oder
+                Schrumpfen <br> <br><br>
+
+            
+
+<h3>Alles zusammen schreiben: </h3>
+<pre>
+  .item {
+  flex: 1 1 200px;
+ <section>/* grow = 1, shrink = 1, basis = 200px */</section> 
+}  
+</pre>
+
+
+
+            </li>
+
+
+
+        </ul>
+        
+
+
+    </main>
+    <footer></footer>
+</body>
+
+</html>
