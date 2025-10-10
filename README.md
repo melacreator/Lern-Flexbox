@@ -1,2 +1,2 @@
-# Lern-Flexbox
-Falls du Flexbox lernen magst, bist du hier willkommen.
+# Lern-Dinge
+Falls du lernen magst, bist du hier willkommen.
