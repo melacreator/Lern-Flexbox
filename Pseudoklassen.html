@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Pseudoklassen.css">
+</head>
+
+<body>
+
+
+
+    <main>
+        <h2>Interaktive Zustände</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Pseudoklasse</th>
+                    <th>Beschreibung</th>
+                    <th>Beispiel</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>:hover</td>
+                    <td>Wird aktiv, wenn der Mauszeiger über einem Element liegt.</td>
+                    <td class="Beispiel"><button class="hover"></button></td>
+                </tr>
+                <tr>
+                    <td>:active</td>
+                    <td>Wird aktiv, während ein Element (z. B. ein Button) angeklickt wird.</td>
+                    <td class="Beispiel"><button class="click"></button></td>
+                </tr>
+                <tr>
+                    <td>:focus</td>
+                    <td>Wird aktiv, wenn ein Element den Tastaturfokus erhält (z. B. ein Input).</td>
+                    <td class="Beispiel">
+                        <button><input type="text" class="test-input" placeholder="Klicke hier für Fokus"></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>:link</td>
+                    <td>Styling für Links, die noch nicht besucht wurden.</td>
+                    <td rowspan="2" class="Beispiel">
+                        <button><a href="https://developer.mozilla.org/de/docs/Web/CSS/:hover"
+                                class="test-link">Link</a>
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>:visited</td>
+                    <td>Styling für Links, die bereits besucht wurden.</td>
+                </tr>
+
+
+            </tbody>
+        </table>
+
+        <h2>Struktur & Position im DOM</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Pseudoklasse</th>
+                    <th>Beschreibung</th>
+                    <th>Beispiel
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="first">:first-child</td>
+                    <td>Wählt das erste Kind eines Elements.</td>
+                    <td rowspan="5" class="list">
+                        <p>1</p>
+                        <p>2</p>
+                        <p>3</p>
+                        <p>4</p>
+                        <p>5</p>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="last">:last-child</td>
+                    <td>Wählt das letzte Kind eines Elements.</td>
+                </tr>
+                <tr>
+                    <td class="nchild">:nth-child(n)</td>
+                    <td>Wählt das n-te Kind eines Elements.</td>
+                </tr>
+                <tr>
+                    <td class="ntype">:nth-of-type(n)</td>
+                    <td>Wählt das n-te Element eines bestimmten Typs.</td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </main>
+    <h2>Formular-Zustände</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Pseudoklasse</th>
+                <th>Beschreibung</th>
+                <th> Beispiel
+
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>:checked</td>
+                <td>Wird aktiv bei aktivierten Checkboxen oder Radios.</td>
+                <td><input type="checkbox" class="checked">klick hier</td>
+            </tr>
+            <tr>
+                <td>:disabled</td>
+                <td>Elemente, die deaktiviert sind.</td>
+                <td><input type="text" class="no" disabled></td>
+            </tr>
+            <tr>
+                <td>:enabled</td>
+                <td>Elemente, die aktiviert sind.</td>
+                <td><input type="text" class="no"></td>
+            </tr>
+            <tr>
+                <td>:required</td>
+                <td>Pflichtfelder in Formularen.</td>
+                <td><input type="text" class="wichtig" required placeholder="Pflichtfeld"></td>
+            </tr>
+            <tr>
+                <td>:valid</td>
+                <td>Feld mit gültiger Eingabe.</td>
+                <td><input type="email" class="gültig" placeholder="nur Emailadressen"></td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    <h2>Sonstige Pseudoklassen</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Pseudoklasse</th>
+                <th>Beschreibung</th>
+                <th> Beispiel
+
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>:not(selector)</td>
+                <td>Wählt Elemente, die nicht dem Selektor entsprechen.</td>
+                <td class="not">
+                    <p>1</p>
+                    <p>2</p>
+                    <span>3</span>
+                    <p>4</p>
+                </td>
+            </tr>
+            <tr>
+                <td>:empty</td>
+                <td>Elemente ohne Inhalt.</td>
+                <td class="empty"><p>1</p>
+                <p>2</p>
+                <p></p>
+                <p>4</p></td>
+            </tr>
+            <tr>
+                <td>:target</td>
+                <td>Aktives Element bei URL-Anker.</td>
+                <td><a href="#ziel" class="ziel">zum Ziel springen</a></td>
+            </tr>
+            <tr class="antiroot">
+                <td>:root</td>
+                <td>Wählt das Wurzelelement (html).</td>
+                <td class="root">sollte weiß sein</td>
+            </tr>
+            <tr>
+                <td>:lang(de)</td>
+                <td>Wählt Elemente basierend auf Sprache.</td>
+                <td class="langu">
+                    <p lang="de">Hallo</p>
+                    <p lang="en">Hello</p>
+                </td>
+            </tr>
+        </tbody>
+
+    </table>
+
+    <h2>Moderne Pseudoklassen (CSS Selectors Level 4)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Pseudoklasse</th>
+                <th>Beschreibung</th>
+                <th>Beispiel</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td id="is1">:is()</td>
+                <td id="is2">Vereinfacht komplexe Selektoren.</td>
+                <td id="is3"> hover </td>
+            </tr>
+            <tr>
+                <td id="is1">:where()</td>
+                <td id="is2">Wie :is(), aber ohne Spezifität.</td>
+                <td id="is3">hover</td>
+            </tr>
+            <tr>
+                <td>:has()</td>
+                <td>Parent-Selektor – wählt ein Element, das etwas Bestimmtes enthält.</td>
+                <td class="special"> :P </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div id="ziel">Ziel
+    </div>
+</body>
+
+</html>

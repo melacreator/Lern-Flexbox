@@ -1,0 +1,217 @@
+table {
+    border: 1px solid black;
+    padding: 5px;
+    border-collapse: collapse;
+    background-color: rgb(235, 228, 219);
+    box-shadow: 1px 2px;
+    margin: 5px;
+}
+
+th,
+td {
+    border: 1px black solid;
+    padding: 5px;
+}
+
+a:link {
+    background: yellow;
+
+}
+
+
+a:visited {
+    background: orange;
+}
+
+
+.hover:hover {
+    background: red;
+}
+
+
+.click:active {
+    background: red;
+}
+
+
+
+input:focus {
+    background: rgb(230, 175, 173);
+    outline: 2px solid red;
+}
+
+
+button {
+    width: 100%;
+    height: 30px;
+}
+
+.list p:first-child,
+.first {
+    color: red;
+}
+
+.list p:last-child,
+.last {
+    color: blue;
+}
+
+.list p:nth-child(even),
+.nchild {
+    color: rgb(43, 226, 98)
+}
+
+.list p:nth-of-type(4),
+.ntype {
+    background-color: blanchedalmond;
+}
+
+.checked:checked {
+    outline: green solid 2px;
+}
+
+.no:disabled {
+    background-color: rgb(206, 204, 204);
+}
+
+.no:enabled {
+    background-color: white;
+
+}
+
+.wichtig:required {
+    border-left: 4px solid red;
+}
+
+.gültig:valid {
+    border: green solid 2px;
+}
+
+.gültig:invalid {
+    border: red solid 2px;
+}
+
+.not p:not(span) {
+    color: red;
+}
+
+.not {
+    display: flex;
+    align-items: center;
+}
+
+.empty {
+    display: flex;
+    align-items: center;
+
+}
+
+.empty p:empty {
+    width: 10px;
+    background-color: red;
+    height: 15px;
+}
+
+#ziel {
+    padding: 20px;
+    background-color: white;
+    border: none;
+    text-align: center;
+
+}
+
+#ziel:target {
+    animation: highlight 5s forwards;
+
+
+}
+
+@keyframes highlight {
+    0% {
+        background-color: rgb(117, 41, 6);
+        border: 2px solid rgb(17, 7, 5);
+    }
+
+    100% {
+        background-color: white;
+        border: none;
+    }
+
+    /* baut eine kleine Animation beim ersten Klicken ein. bei :target funktioniert KEIN transition/transform*/
+}
+
+
+
+
+.ziel:link {
+    color: black;
+    background-color: rgb(235, 228, 219);
+    text-decoration: none;
+
+}
+
+.ziel:visited {
+    color: black;
+    background-color: rgb(235, 228, 219);
+    text-decoration: none;
+}
+
+.antiroot {
+    background-color: rgb(213, 184, 226);
+}
+
+:root {
+    --zellenfarbe: white
+        /*
+    andere Beispiele:
+
+    --hauptfarbe: orange;          
+    --hintergrundfarbe: #f0f0f0;  
+    --highlightfarbe: yellow;      
+    --textgroesse: 16px;           
+    --abstand: 10px;              
+    --rahmenfarbe: gray;           
+    --radius: 5px;              
+    
+    */
+}
+
+td.root {
+    background-color: var(--zellenfarbe);
+    /*var = eine variabel zu ändernde Eigenschaft*/
+}
+
+.langu {
+    text-align: center;
+}
+
+.langu p {
+    margin: 0;
+}
+
+p:lang(en) {
+    font-style: italic;
+}
+
+p:lang(de) {
+    font-weight: bold;
+}
+
+:is(#is1, #is2) {
+    color: transparent;
+}
+
+:is(#is1, #is2, #is3):hover {
+    color: rgb(156, 26, 26);
+}
+
+:where(#is1, #is2) {
+    color: black;
+    /*man sieht, dass where auch is nicht überschreibt, weil es immer "Gewicht" 0 hat*/
+}
+
+:where(#is1, #is2, #is3):hover {
+    text-decoration: underline;
+}
+
+tr:has(.special){background-color: rgb(195, 171, 218);}
